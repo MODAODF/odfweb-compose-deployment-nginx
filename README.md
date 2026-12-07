@@ -233,6 +233,8 @@ The following materials are referenced in the development of this product:
   Explains how to check the health status of a MariaDB container in a Compose file.
 * [Rob van Oostenrijk's reply | use serverinfo for docker healthcheck · Issue #676 · nextcloud/docker](https://github.com/nextcloud/docker/issues/676)  
   Explains how to check the health status of a Nextcloud-like container in a Compose file.
+* [Using MariaDB with TCMalloc or jemalloc | Server | MariaDB Documentation](https://mariadb.com/docs/server/server-management/install-and-upgrade-mariadb/compiling-mariadb-from-source/compiling-mariadb-with-extra-modulesoptions/using-mariadb-with-tcmalloc-or-jemalloc)  
+  Explains the benefits of using jemalloc as MariaDB service's memory allocator, and how to verify its usage.
 
 ## Licensing
 

@@ -233,6 +233,8 @@ ODFWEB 服務的 HTTPS 連接埠號碼。
   說明如何於 Compose 設定檔中檢查 MariaDB 服務容器的健康狀態。
 * [Rob van Oostenrijk 的回應 | use serverinfo for docker healthcheck · Issue #676 · nextcloud/docker](https://github.com/nextcloud/docker/issues/676)  
   說明如何在 Compose 設定檔中檢查類 Nextcloud 服務容器的健康狀態。
+* [Using MariaDB with TCMalloc or jemalloc | Server | MariaDB Documentation](https://mariadb.com/docs/server/server-management/install-and-upgrade-mariadb/compiling-mariadb-from-source/compiling-mariadb-with-extra-modulesoptions/using-mariadb-with-tcmalloc-or-jemalloc)  
+  說明在 MariaDB 服務中使用 jemalloc 作為記憶體配置器的好處，以及如何驗證其使用。
 
 ## 授權條款
 
