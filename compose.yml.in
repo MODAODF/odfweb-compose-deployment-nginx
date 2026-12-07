@@ -26,9 +26,9 @@ services:
     # Note: Check the recommend version here: https://docs.odfweb.com/server/latest/admin_manual/installation/system_requirements.html#server
     image: mariadb:10.11
     restart: always
-    command: --transaction-isolation=READ-COMMITTED
     volumes:
       - db:/var/lib/mysql
+      - ./my.cnf.d:/etc/mysql/conf.d:ro
     env_file:
       - db.env
     oom_score_adj: -600

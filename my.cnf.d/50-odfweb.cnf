@@ -1,0 +1,19 @@
+# Companion MariaDB drop-in configuration file for the ODFWEB service
+#
+# Copyright 2026 OSS Integral Institute Co., Ltd. <https://www.ossii.com.tw/contact>
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[mysqld]
+transaction_isolation = READ-COMMITTED
+binlog_format = ROW
+skip_name_resolve = 1
+innodb_buffer_pool_size = 512M
+innodb_flush_log_at_trx_commit = 2
+innodb_log_buffer_size = 32M
+innodb_max_dirty_pages_pct = 90
+query_cache_type = 1
+query_cache_limit = 2M
+query_cache_min_res_unit = 2k
+query_cache_size = 64M
+tmp_table_size= 64M
+max_heap_table_size= 64M
+innodb_lock_wait_timeout=300
