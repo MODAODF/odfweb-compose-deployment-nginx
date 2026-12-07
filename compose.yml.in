@@ -69,6 +69,7 @@ services:
       - ./data:/var/www/html/data
       #- ./theme:/var/www/html/themes/custom
       - ./app-hooks/post-installation:/docker-entrypoint-hooks.d/post-installation
+      - ./php-fpm.d:/usr/local/etc/php-fpm.d
     env_file:
       - db.env
       - app.env

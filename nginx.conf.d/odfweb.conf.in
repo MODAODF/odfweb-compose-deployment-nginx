@@ -220,4 +220,19 @@ server {
     location / {
         try_files $uri $uri/ /index.php$request_uri;
     }
+
+    # Expose PHP-FPM status endpoint for monitoring purposes
+    location = /fpm-status {
+        # Only allow allowlisted client IP addresses to access
+        # to the status endpoint
+        allow 127.0.0.1;
+        deny all;
+
+        # Avoid cluttering access logs
+        access_log off;
+
+        fastcgi_pass php-handler;
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+    }
 }
