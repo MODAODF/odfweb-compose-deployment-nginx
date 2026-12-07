@@ -52,6 +52,8 @@ services:
       # Example configuration to fix timezone of log entries to
       # CST-8(UTC+8, Asia/Taipei)
       #- TZ=CST-8
+    # Reduce chance of being OOM-killed by the kernel
+    oom_score_adj: -400
 
   app:
     image: ossiidev/odfweb:5-fpm
