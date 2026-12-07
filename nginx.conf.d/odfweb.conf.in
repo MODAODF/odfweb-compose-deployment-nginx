@@ -226,6 +226,7 @@ server {
         # Only allow allowlisted client IP addresses to access
         # to the status endpoint
         allow 127.0.0.1;
+        allow 192.168.213.0/24;
         deny all;
 
         # Avoid cluttering access logs
