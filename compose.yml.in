@@ -31,6 +31,7 @@ services:
       - db:/var/lib/mysql
     env_file:
       - db.env
+    oom_score_adj: -600
     healthcheck:
       test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
       start_period: 5s
