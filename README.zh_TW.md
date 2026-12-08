@@ -3,7 +3,7 @@
 快速地部署一個符合需求的 ODFWEB 服務（NGINX+FPM 變體）
 
 <https://github.com/MODAODF/odfweb-compose-deployment-nginx>  
-[![pre-commit 框架已引入標誌](https://img.shields.io/badge/pre--commit-已引入-brightgreen?logo=pre-commit&logoColor=white "鄙專案使用 pre-commit 框架來檢查潛在問題")](https://pre-commit.com/)
+[![pre-commit 框架已引入標誌](https://img.shields.io/badge/pre--commit-已引入-brightgreen?logo=pre-commit&logoColor=white "本專案使用 pre-commit 框架來檢查潛在問題")](https://pre-commit.com/)
 
 [English](README.md) 台灣中文
 
