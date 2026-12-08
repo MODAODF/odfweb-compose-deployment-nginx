@@ -49,6 +49,7 @@ services:
     volumes:
       - redis:/data
       - ./redis-config:/usr/local/etc/redis:ro
+    command: redis-server /usr/local/etc/redis/redis.conf
     environment: []
       # Example configuration to fix timezone of log entries to
       # CST-8(UTC+8, Asia/Taipei)
